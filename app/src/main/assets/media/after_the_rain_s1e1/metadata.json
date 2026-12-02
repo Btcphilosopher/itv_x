@@ -1,0 +1,11 @@
+{
+  "id": "after_the_rain_s1e1",
+  "duration_seconds": 24.0,
+  "renditions": [
+    "720p",
+    "480p",
+    "360p"
+  ],
+  "captions": "captions_en.vtt",
+  "master_playlist": "master.m3u8"
+}

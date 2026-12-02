@@ -1,0 +1,11 @@
+{
+  "id": "the_harbour_s1e1",
+  "duration_seconds": 20.0,
+  "renditions": [
+    "720p",
+    "480p",
+    "360p"
+  ],
+  "captions": "captions_en.vtt",
+  "master_playlist": "master.m3u8"
+}

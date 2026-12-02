@@ -1,0 +1,8 @@
+{
+  "name": "VistaX",
+  "description": "Independent mobile streaming concept with configurable branding, FastAPI backend, real Media3 HLS playback, profile-scoped watchlists, and live channel guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
